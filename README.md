@@ -24,13 +24,19 @@ If you are already logged in just refreshing the browser should trigger your Moo
 If not then navigate to Administration > Notifications.
 
 ## Configuration
-To configure antivirus please go to the the MIME Blocker configuration page Site administration > Plugins > Antivirus plugins > Mime Blocker antivirus and add the list of allowed types, all types separated by semicolon (;)
+To configure antivirus please go to the MIME Blocker configuration page at Site administration > Plugins > Antivirus plugins > Mime Blocker antivirus. The plugin supports two scan modes:
 
+- **Allow mode:** only the configured MIME types can be uploaded. Configure the allowed types separated by semicolon (;).
+- **Deny mode:** the configured MIME types are blocked, while all other MIME types can be uploaded. Configure the denied types separated by semicolon (;).
 
 ## Note
 To see wether  antivirus is successfully installed go to the Plugins page in Administration > Site Administration > Plugins > Plugins overview lists all installed plugins, together with the version number,release, availability (enabled or disabled) and settings link
 
 ## Release logs
+
+### Version 2026121200
+- Add deny mode for blocking configured MIME types (with possibilty to use MIME types unknown to Moodle's core MIME types) while allowing all other types
+- Rely on core antivirus manager to quarantine file
 
 ### Version 2019082904
 - Validate input MIME types in setting page with Moodle core MIME types
